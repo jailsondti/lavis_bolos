@@ -1,0 +1,32 @@
+# Dependências e builds (caso utilize Node/Vite futuramente)
+node_modules/
+dist/
+.vite/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs e temporários
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.cache/
+tmp/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Arquivos originais de referência na raiz (já copiados para assets/images/)
+/0f0c6e3a-0edc-41bb-b7db-82e81ce24461.png
+/b7bf1a78-f465-4e6f-b874-5ddadbe07d8a.png
+/bolo_de_chocolate.png
+/bolo_de_laranja.png
+/bolo_de_pote.png
+/bolo_de_pote (1).png
